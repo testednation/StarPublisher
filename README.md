@@ -160,3 +160,13 @@ Starpublisher/
 ## 📄 License
 
 Starpublisher is distributed under the [MIT License](LICENSE). See [CREDITS.md](CREDITS.md) for full project acknowledgments.
+
+<!-- latest-release:start -->
+## Latest release: 1136
+
+Released 2026-12-16. [Release notes](https://gitlab.com/ibay770/starpublisher-github/-/releases/1136)
+
+Downloads:
+- [Starpublisher_v2.5.0_Build1136.zip](https://gitlab.com/api/v4/projects/90404687/packages/generic/starpublisher-github/1136/Starpublisher_v2.5.0_Build1136.zip)
+
+<!-- latest-release:end -->
