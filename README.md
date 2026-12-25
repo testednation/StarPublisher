@@ -170,3 +170,5 @@ Downloads:
 - [Starpublisher_v2.5.0_Build1136.zip](https://gitlab.com/api/v4/projects/90404687/packages/generic/starpublisher-github/1136/Starpublisher_v2.5.0_Build1136.zip)
 
 <!-- latest-release:end -->
+
+**Mirrors:** [GitHub](https://github.com/testednation/StarPublisher) · [GitLab](https://gitlab.com/ibay770/starpublisher-github) · [GitFlic](https://gitflic.ru/project/ibay770/starpublisher-github)
